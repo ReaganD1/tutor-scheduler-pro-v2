@@ -1,0 +1,6 @@
+booked_ahead,bookings,cancelled,cancelled_pct,refunded_usd
+Under 1 day,88,4,4.5,0
+1 to 3 days,1326,98,7.4,1518.5
+3 to 7 days,1506,142,9.4,3984
+7 to 14 days,497,100,20.1,3209.5
+14 days or more,117,46,39.3,1485.5

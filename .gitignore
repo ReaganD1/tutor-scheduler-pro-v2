@@ -1,0 +1,8 @@
+node_modules
+web/dist
+data/pg
+/data
+.env
+.DS_Store
+__pycache__
+.ipynb_checkpoints

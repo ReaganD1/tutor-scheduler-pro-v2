@@ -1,0 +1,7 @@
+check_name,problems
+Charge differs from booking price,0
+Refund is not the full price,0
+Finished session has neither or both of payout and refund,0
+Money in does not equal platform fee plus payouts,0
+Review on a session that did not happen,0
+Session starts before it was booked,0
