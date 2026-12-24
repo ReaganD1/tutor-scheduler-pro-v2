@@ -3,22 +3,6 @@
 An online tutoring marketplace with its own analytics. Students find a tutor with open time, book and meet by video.
 Tutors set their hours and rate and keep 80%. Every search, booking and payment feeds a set of SQL reports.
 
-![Analytics page](docs/analytics.png)
-
-> **Demo data.** All people, reviews and sales are simulated ([how](docs/simulation.md)), and the payment step moves no money.
-
-## What the analysis found
-
-| Question | Answer in the simulated 2026 data | Where |
-|---|---|---|
-| Where do we lose students? | 28% of searches found no free tutor. Math and Science evenings are half of those. | [SQL](analytics/queries/03_demand_gap.sql) |
-| Do reminders work? | Missed sessions were 7.7% with a reminder and 12.9% without. Difference 5.2 points, 95% interval 3.1 to 7.4. | [Notebook](analytics/analysis.ipynb) |
-| Which bookings get cancelled? | Bookings made 7 or more days ahead are 17% of bookings and 37% of cancellations. | [SQL](analytics/queries/06_cancellation_by_lead_time.sql) |
-| Does the first session matter? | 80% booked again after 5 stars, 51% after 1 to 3 stars. | [SQL](analytics/queries/08_first_session_rating.sql) |
-
-**Recommendation:** recruit evening Math and Science tutors first, send reminders to everyone, and test a confirmation step
-for bookings made a week or more ahead. Limits are listed at the end of the [notebook](analytics/analysis.ipynb).
-
 ## Run it
 
 You need [Node.js](https://nodejs.org) 22.12 or newer. PostgreSQL is included through
